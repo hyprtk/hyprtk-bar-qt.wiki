@@ -60,7 +60,7 @@ flags see **[Installation](Installation)**.
   makes them executable.
 - **Config seeding + migration** — copies the repo `config.json` if none exists,
   then runs `paths.py` from both the install dir and the Quickshell dir to trigger
-  the one-time GTK→Qt config migration.
+  the one-time legacy-config migration.
 - **Bundled pywal16 + venv** — copies `vendor/pywal16` into the install dir; makes
   a `--system-site-packages` venv if absent; writes the `wal` launcher (which sets
   `PYTHONPATH` and runs `python -m pywal`).

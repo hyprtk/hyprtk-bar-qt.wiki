@@ -1,10 +1,10 @@
 # Configuration
 
 hyprtk-bar-qt is driven by a single JSON file,
-`~/.config/hyprtk-bar-qt/config.json`, owned entirely by the Qt bar. It is
-separate from the GTK `hyprtk-bar`'s config (which is read **once**, on first run,
-only to seed this one). Everything in the **Settings** and **Themer** panels
-writes back here (see **[Settings Window](Settings-Window)**).
+`~/.config/hyprtk-bar-qt/config.json`, owned entirely by the bar. A legacy config
+from an older bar is read **once**, on first run, only to seed this one.
+Everything in the **Settings** and **Themer** panels writes back here (see
+**[Settings Window](Settings-Window)**).
 
 Most users never edit the file by hand — the panels do. This page is the
 reference for its schema.
@@ -21,7 +21,7 @@ The file carries two overlapping key families:
   `backend/hyprtk_bar_qt/barsettings.py`.
 - **Legacy flat keys** — `clockFormat`, `layoutLeft`, `themeSource`,
   `quicklinkLinks`, `arcMenuPosition`, `menuPower`, `sysmonInterval`, `uiAnimations`,
-  `border_width`, … — kept for GTK parity / back-compat and read only as
+  `border_width`, … — kept for backward compatibility and read only as
   **fallbacks**. `config/Config.qml` loads/saves this set.
 
 **Every write is a merge.** The Settings/Themer panels and `Config.qml` both go

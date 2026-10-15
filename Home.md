@@ -8,9 +8,8 @@ quick settings, a start menu, a Mission-Center-style system monitor, a built-in
 notification daemon, free-floating desktop widgets — all themed live from your
 **pywal16** palette.
 
-> The Qt rewrite replaced the GTK4 `hyprtk-bar`. QtWidgets has no supported
-> layer-shell binding for Python, so the shell is QML and any logic that is
-> awkward in QML lives in a Qt-free Python backend.
+> The shell is QML because QtWidgets has no supported layer-shell binding for
+> Python; any logic that is awkward in QML lives in a Qt-free Python backend.
 
 ---
 
@@ -95,7 +94,6 @@ Hyprland configuration are documented in the companion wiki:
 | --- | --- | --- |
 | **hyprtk dots** | The any-distro Hyprland installer + desktop config that installs and autostarts the bar | **[hyprtk dots wiki ↗](https://github.com/hyprtk/dotfiles/wiki)** |
 | **hyprtk-usb** | Write a hyprtk ISO to a USB stick (+ persistence) | [repository ↗](https://github.com/hyprtk/hyprtk-usb) |
-| **hyprtk-bar (GTK)** | The retired GTK4 bar this rewrite replaces | [repository ↗](https://github.com/hyprtk/hyprtk-bar) |
 
 ---
 

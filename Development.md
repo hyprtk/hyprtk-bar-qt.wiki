@@ -98,12 +98,12 @@ Hyprland.
 
 ## Roadmap
 
-The Qt rewrite reached feature parity with the retired GTK bar. Recent work
+hyprtk-bar-qt is feature-complete and actively polished. Recent work
 (`CHANGELOG.md`) has been polish: the full lock-screen Themer page, routing the
 Lock action through `lock.sh`/hyprlock, widget-movement/boundary fixes, the System
 Monitor Apps page, and a full security/perf/look-and-feel review at 0.41.0.
-Deliberate differences from the GTK bar remain: the QML shell uses colour tokens
-instead of the GTK CSS builders, and it does not generate GTK themes.
+Deliberate design choices: the QML shell uses colour tokens rather than generating
+CSS, and it does not generate GTK themes.
 
 Possible future work: MPRIS enhancements, extended start-menu Places, and further
 visual parity.

@@ -23,9 +23,9 @@ A module shows only if its id is in `layout.left/center/right` **and** its
 ## My settings changes do nothing
 
 You may be editing the wrong config. hyprtk-bar-qt uses
-`~/.config/hyprtk-bar-qt/config.json`; the retired GTK bar used
-`~/.config/hyprtk-bar/config.json`. The Qt bar reads the GTK one **once**, on
-first run, only to seed its own. Edit the Qt file (or use the panels).
+`~/.config/hyprtk-bar-qt/config.json`. A legacy config from an older bar is read
+**once**, on first run, only to seed this file. Edit the Qt config (or use the
+panels).
 
 ## Notifications don't appear
 

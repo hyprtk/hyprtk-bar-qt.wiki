@@ -26,4 +26,3 @@
 **Companion wikis**
 - [hyprtk dots wiki ↗](https://github.com/hyprtk/dotfiles/wiki)
 - [hyprtk-usb repo ↗](https://github.com/hyprtk/hyprtk-usb)
-- [hyprtk-bar (GTK, retired) ↗](https://github.com/hyprtk/hyprtk-bar)

@@ -1,9 +1,9 @@
 # Settings Window
 
-`surface/Settings.qml` is a centred layer-shell panel that edits the Qt bar's own
-config (`~/.config/hyprtk-bar-qt/config.json`) — **not** the GTK bar's. Opened
-from the `settings` module, the bar's right-click menu, or the start menu's
-footer gear; IPC target `settings`.
+`surface/Settings.qml` is a centred layer-shell panel that edits the bar's own
+config (`~/.config/hyprtk-bar-qt/config.json`). Opened from the `settings`
+module, the bar's right-click menu, or the start menu's footer gear; IPC target
+`settings`.
 
 Every change is written through the backend's atomic read-modify-write merge, so
 Settings, the Themer and `Config.qml` never clobber each other. Edits are
