@@ -1,3 +1,5 @@
+<p align="center"><img src="hyprtk-banner.png" alt="hyprtk-bar-qt — part of the hyprtk suite" width="100%" /></p>
+
 # hyprtk-bar-qt
 
 **A modern, feature-complete taskbar for the Hyprland Wayland compositor** — the
