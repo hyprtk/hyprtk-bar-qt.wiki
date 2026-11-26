@@ -60,7 +60,7 @@ without restarting the bar.
 | Key | Default | Meaning |
 | --- | --- | --- |
 | `source` | `"pywal"` | `pywal` \| `imported` \| `manual` \| `""` (→ pywal) |
-| `theme_name` | — | Name of an applied bar theme (drives the rofi variant) |
+| `theme_name` | — | Name of an applied bar theme |
 | `background` / `foreground` / `accent` | `#1e1e2e` / `#e5e7eb` / `#c084fc` | Manual/imported colours |
 | `border_animation` | `true` | Animate the accent border |
 

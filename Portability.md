@@ -46,7 +46,7 @@ each feature simply disappears when its binary is missing:
 | Brightness | `brightnessctl` (with a `hyprsunset` gamma fallback) |
 | System monitor (DIMMs, GPU, drives) | `dmidecode`, `pciutils` (`lspci`), `rocminfo` |
 | Clipboard | `cliphist` + `wl-clipboard` |
-| Folder picker | `rofi` |
+| Folder picker | the bar's own QML folder picker (no external tool) |
 | Wallpaper / theme | `awww` / `swww`, `matugen` |
 | Audio visualizer | `cava` |
 | Thumbnails | ImageMagick, Pillow |

@@ -36,17 +36,17 @@ overridable, so state colours stay meaningful whatever theme you pick.
 
 ## `theme.source`
 
-| Value | Bar colours | rofi variant |
+| Value | Bar colours | Papirus folders |
 | --- | --- | --- |
-| `pywal` (default) | live pywal palette | `hyprtk-pywal.rasi` |
-| `imported` | an imported waybar theme's resolved bg/fg/accent | `<theme_name>.rasi` |
-| `manual` | the `theme{}` block colours | `<theme_name>.rasi` |
-| `""` | falls back to pywal | `hyprtk-pywal.rasi` |
+| `pywal` (default) | live pywal palette | recoloured from the same palette |
+| `imported` | an imported waybar theme's resolved bg/fg/accent | recoloured from that accent |
+| `manual` | the `theme{}` block colours | recoloured from that accent |
+| `""` | falls back to pywal | recoloured from pywal |
 
 Applying a theme goes through **`ThemeSync`**, which writes both the flat
 overrides and the nested `theme{}` block in **one atomic patch** (so nothing is
-clobbered), then re-links the rofi variant via `sync-rofi-theme.sh`
-(`data/ThemeSync.qml:25-64`). "Follow pywal" clears the overrides.
+clobbered), then re-colours the Papirus folders (`data/ThemeSync.qml:25-64`).
+"Follow pywal" clears the overrides.
 
 ---
 
@@ -103,13 +103,12 @@ exposes `list` / `palette` / `installed` / `import` / `remove` to the UI.
 ## The Theme Manager panel
 
 Toggle it from the `themer` module, the "Theme Manager" quicklink, or
-`hyprtk-bar-qt-themer-toggle`. It has nine pages:
+`hyprtk-bar-qt-themer-toggle`. It has eight pages:
 
 | Page | Does |
 | --- | --- |
 | **Wallpaper** | Folder picker + 4-column thumbnail grid; Rescan / Apply / Random |
 | **Pywal** | 16-colour palette inspector, saved schemes, random wallpaper |
-| **Rofi** | The active `variant.rasi` symlink + regenerated variants |
 | **Bar Themes** | The nine themes above |
 | **Matuwall** | A TOML editor over `matuwall.py get/set` |
 | **Lock Screen** | Reads/edits the active locker's config; "Re-apply Pywal Theme" |
@@ -118,16 +117,19 @@ Toggle it from the `themer` module, the "Theme Manager" quicklink, or
 | **Import** | Import / list / remove waybar themes |
 
 Backend helpers: `wallpapers.py`, `pywal.py`, `themes.py`, `theme_import.py`,
-`matuwall.py`, `lock.py`, `icons.py`, `pickdir.py` — all under
+`matuwall.py`, `lock.py`, `icons.py` — all under
 `backend/hyprtk_bar_qt/`.
 
 ---
 
-## Rofi and the lock screen
+## Launcher and the lock screen
 
-- **Rofi** — `sync-rofi-theme.sh` links `~/.config/rofi/variant.rasi` to a variant
-  named from `theme.source` and `theme.theme_name` (`hyprtk-pywal` for pywal,
-  otherwise `<theme_name>`), so launchers match the bar.
+The launcher is the bar's own (`surface/Launcher.qml`) and takes its palette from
+`data/LauncherTheme.qml`: `auto` follows the bar's resolved theme, the legacy
+theme variants are kept there too. Rofi was removed in v1.5.0.
+
+## Lock screen
+
 - **Lock screen** — `LockSync` watches `~/.cache/wal/colors.json` and re-tints the
   active locker after every wallpaper change (`data/LockSync.qml:20-33`). For
   hyprlock this is a no-op (hyprlock renders its own `hyprlock-colors.conf`); for

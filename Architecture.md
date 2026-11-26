@@ -97,8 +97,8 @@ External signals (for keybinds that predate the IPC helpers) are handled by
 Other bridges instantiated at the shell root:
 
 - **`ThemeSync`** — writes the theme (both the flat overrides and the nested
-  `theme{}` block) through the backend in one atomic patch, then re-links the rofi
-  variant (`data/ThemeSync.qml:25-64`).
+  `theme{}` block) through the backend in one atomic patch, then re-colours the
+  Papirus folders (`data/ThemeSync.qml:25-64`).
 - **`LockSync`** — watches `~/.cache/wal/colors.json` and re-tints the active
   locker (`data/LockSync.qml:20-33`).
 
@@ -140,7 +140,7 @@ Quickshell singletons avoid QtQuick name clashes (the theme is `Theme`, not
    build, no network).
 3. **Optional feature binaries** (each degrades gracefully): `nmcli`,
    `bluetoothctl`, `wpctl`, `brightnessctl`, `hyprsunset`, `dmidecode`, `lspci`,
-   `cliphist` + `wl-clipboard`, `rofi`, `cava`, ImageMagick/Pillow, `matugen`,
+   `cliphist` + `wl-clipboard`, `cava`, ImageMagick/Pillow, `matugen`,
    `awww`/`swww`, papirus-folders, `pkexec`.
 
 ---
@@ -158,7 +158,7 @@ surface/
   ArcMenu.qml                 corner FAB item arc (IPC-toggleable)
   BarMenu.qml                 bar right-click menu
   StartMenu.qml               start menu (whisker/win7/win11/plasma)
-  Themer.qml                  Theme Manager (wallpaper, pywal, rofi, themes, lock, icons, …)
+  Themer.qml                  Theme Manager (wallpaper, pywal, themes, lock, icons, …)
   SysMonitor.qml              Mission Center-style system monitor dialog
   NotificationCenter.qml      notification history panel (bell)
   Notifications.qml           transient toast stack

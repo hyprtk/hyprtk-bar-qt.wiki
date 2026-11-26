@@ -53,8 +53,8 @@ and the backend is restarted when crossing that boundary
 
 ## Clipboard
 
-`surface/Clipboard.qml` — an in-bar clipboard history (replaces `cliphist` +
-rofi). Opened by the `cliphist` quicklink, the `clipboard` arc action, or
+`surface/Clipboard.qml` — an in-bar clipboard history (it replaced the old
+`cliphist` + rofi popup). Opened by the `cliphist` quicklink, the `clipboard` arc action, or
 `hyprtk-bar-qt-clipboard-toggle` / `SIGHUP`; IPC target `clipboard`.
 
 - Search filters the entries by their `info` line.

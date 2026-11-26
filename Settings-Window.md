@@ -27,7 +27,7 @@ The panel has **nine pages**:
 
 ## Notes
 
-- The **Themes** page routes through `ThemeSync` (so the rofi variant follows) and
+- The **Themes** page routes through `ThemeSync` (so the Papirus folders follow) and
   the **Widgets** page keeps desktop-widget opacity in step with the bar opacity.
 - The **Modules** page special-cases the start button (`center.start_button`).
 - Because the settings panel edits the structured blocks, the legacy flat keys

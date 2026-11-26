@@ -85,7 +85,7 @@ well as the install dir:
 ## Versioning & status
 
 The version lives in `backend/hyprtk_bar_qt/__init__.py` (`__version__`, currently
-`0.41.10`) and is mirrored by the `CHANGELOG.md` history. The `pyproject.toml`
+`0.43.27`) and is mirrored by the `CHANGELOG.md` history. The `pyproject.toml`
 takes the version dynamically from that module, and it has **no dependencies**.
 
 > Note: `derivation.nix` still carries an older version string — a known drift to
